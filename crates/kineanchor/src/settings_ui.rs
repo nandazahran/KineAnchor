@@ -36,10 +36,10 @@ const MAPPINGS_FRIENDLY: [&str; 2] = ["Car & bus", "Boat & ship"];
 const MAPPINGS_ADVANCED: [&str; 2] = ["Force & tilt", "Full 6-DoF"];
 
 const DEPENDENCIES: [(&str, &str); 6] = [
-    ("eframe / egui 0.31.1", "MIT OR Apache-2.0"),
+    ("eframe / egui 0.32.3", "MIT OR Apache-2.0"),
     ("smithay-client-toolkit 0.21.1", "MIT"),
     ("wayland-client 0.31.15", "MIT"),
-    ("qrcode 0.14.1, serde 1.0", "MIT OR Apache-2.0"),
+    ("qrcode 0.15.0, serde 1.0", "MIT OR Apache-2.0"),
     ("lucide-icons (vector baseline)", "ISC"),
     ("IBM Plex Sans & Mono", "OFL-1.1"),
 ];
